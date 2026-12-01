@@ -81,6 +81,13 @@ extern void func_TraceEvents(void);
 extern void func_TraceGuids(void);
 extern void func_UserHiveAccess(void);
 
+extern void func_AuditPolicy(void);
+extern void func_EventAccess(void);
+extern void func_InstallTraceGuids(void);
+extern void func_SechostExports(void);
+extern void func_ServiceWait(void);
+extern void func_CredProtect(void);
+extern void func_TokenRegLsaAppMgmt(void);
 const struct test winetest_testlist[] =
 {
     { "TraceCallback", func_TraceCallback },
@@ -161,5 +168,12 @@ const struct test winetest_testlist[] =
     { "TraceEvents", func_TraceEvents },
     { "TraceGuids", func_TraceGuids },
     { "UserHiveAccess", func_UserHiveAccess },
+    { "AuditPolicy", func_AuditPolicy },
+    { "EventAccess", func_EventAccess },
+    { "InstallTraceGuids", func_InstallTraceGuids },
+    { "SechostExports", func_SechostExports },
+    { "ServiceWait", func_ServiceWait },
+    { "CredProtect", func_CredProtect },
+    { "TokenRegLsaAppMgmt", func_TokenRegLsaAppMgmt },
     { 0, 0 }
 };
