@@ -11,6 +11,8 @@ endif()
 
 list(APPEND SOURCE
     C99Math.c
+    complex_math.c
+    unexpected_handler.c
     cbrt.c
     ../crt/_finite.c
     fmod_special.c

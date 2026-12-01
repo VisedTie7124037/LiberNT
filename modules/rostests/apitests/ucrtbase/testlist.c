@@ -64,6 +64,8 @@ extern void func_nextafter(void);
 extern void func_atan2_quadrants(void);
 
 
+extern void func_complex_math(void);
+extern void func_unexpected_handler(void);
 const struct test winetest_testlist[] =
 {
     { "C99Math", func_C99Math },
@@ -126,5 +128,7 @@ const struct test winetest_testlist[] =
     { "nextafter", func_nextafter },
     { "atan2_quadrants", func_atan2_quadrants },
 
+    { "complex_math", func_complex_math },
+    { "unexpected_handler", func_unexpected_handler },
     { 0, 0 }
 };
